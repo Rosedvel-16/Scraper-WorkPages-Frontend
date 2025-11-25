@@ -25,7 +25,7 @@ function App() {
     if (filters.fuente) params.append('fuente', filters.fuente);
 
     try {
-      const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000';
+      const API_URL = 'https://scraper-workpages-backend-production.up.railway.app';
 
       const response = await fetch(`${API_URL}/api/search?${params.toString()}`);
       
